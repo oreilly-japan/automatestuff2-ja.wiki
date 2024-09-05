@@ -5,7 +5,7 @@
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
 <!-- 
-### 第2刷まで
+### 第3刷まで
 
 #### ■XX章 p.XX XX行目
 **誤**
@@ -17,6 +17,28 @@
 ★fuga★
 ```
  -->
+
+### 第2刷まで
+
+#### ■10章 p.290 16行目
+**誤**
+```
+FILE INSIDE C:\delicious\cats 内のファイル: catnames.txt
+```
+**正**
+```
+C:\delicious\cats 内のファイル: catnames.txt
+```
+
+#### ■10章 p.290 17行目
+**誤**
+```
+FILE INSIDE C:\delicious\cats 内のファイル: zophie.jpg
+```
+**正**
+```
+C:\delicious\cats 内のファイル: zophie.jpg
+```
 
 ### 第1刷
 
